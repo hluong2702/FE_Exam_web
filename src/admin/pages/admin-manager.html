@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quản lý đào tạo</title>
+    <link
+      rel="icon"
+      type="image/x-icon"
+      href="https://upload.wikimedia.org/wikipedia/commons/b/ba/Logo-Rikkei.png"
+    />
+    <link rel="stylesheet" href="../styles/admin-manager.css" />
+    <link rel="stylesheet" href="../styles/layout.css" />
+    <link rel="stylesheet" href="../../styles/reset.css" />
+    <link rel="stylesheet" href="../../styles/font.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-SgOJa3DmI69IUzQ2PVdRZhwQ+dy64/BUtbMJw1MZ8t5HZApcHrRKUc4W0kG879m7"
+      crossorigin="anonymous"
+    />
+  </head>
+  <body>
+    <div class="layout">
+      <div id="sidebar-container"></div>
+      <div class="container">
+        <header>
+          <div class="add">
+            <div>
+              <div class="nav-links">
+                <div>
+                  <a class="links active" id="all" href="#"
+                    >Tất cả <span id="totalAccount"></span
+                  ></a>
+                </div>
+                <div>
+                  <a class="links active" id="admin-fill" href="#"
+                    >Admin <span id="countAdmin"></span
+                  ></a>
+                </div>
+                <div>
+                  <a class="links active" id="user-fill" href="#"
+                    >User <span id="countUser"></span
+                  ></a>
+                </div>
+              </div>
+            </div>
+            <div class="option">
+              <div class="position-search">
+                <input
+                  id="search"
+                  class="search"
+                  type="text"
+                  placeholder="Search Name Users..."
+                />
+              </div>
+              <div>
+                <button id="btn-add" class="btn-add">
+                  <span class="icon-Adduser"
+                    ><ion-icon name="person-add-outline"></ion-icon
+                  ></span>
+                  Add User
+                </button>
+              </div>
+            </div>
+          </div>
+          <!--  -->
+        </header>
+        <main>
+          <table class="table" id="table">
+            <thead class="table-light">
+              <tr class="table-title">
+                <th>ID</th>
+                <th>Name</th>
+                <th>Ngày sinh</th>
+                <th>Email / Phone</th>
+                <th>Position</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="body"></tbody>
+          </table>
+
+          <div id="pagination" class="pagination"></div>
+        </main>
+        <footer></footer>
+
+        <!-- <script src="../js/loadSidebar.js"></script> -->
+        <!-- add -->
+        <div class="overlay-add" id="overlay-add">
+          <form class="form-add" id="form-add">
+            <div class="title-modal">
+              <h4>Thêm tài khoản</h4>
+              <img
+                class="cancel-icon"
+                src="../assets/icons/cancel.png"
+                alt=""
+              />
+            </div>
+
+            <div class="new-image">
+              <img
+                class="avatar-icon"
+                src="../assets/icons/FE Practice/vuesax/linear/user.png"
+                alt=""
+              />
+              <input
+                type="text"
+                id="input-image"
+                placeholder="Gán link ảnh vào để làm ảnh đại diện"
+              />
+            </div>
+            <label for="">Name</label>
+            <input type="text" id="new-name" placeholder="Nhập họ tên" />
+            <p id="error-name" class="error"></p>
+            <label for="">Birthday</label>
+            <input type="date" id="new-date" placeholder="DD/MM/YYYY" />
+            <p id="error-date" class="error"></p>
+            <label for="">Email / Phone</label>
+            <input
+              type="text"
+              id="new-account"
+              placeholder="Nhập email hoặc số điện thoại"
+            />
+            <p id="error-account" class="error"></p>
+            <label for="">Password</label>
+            <input
+              type="password"
+              id="new-password"
+              placeholder="Nhập mật khẩu"
+            />
+            <p id="error-password" class="error"></p>
+            <label for="">Position</label>
+            <select name="position" id="position">
+              <option value="Admin">Admin</option>
+              <option value="User">User</option>
+            </select>
+            <button class="btn-add-user">Thêm tài khoản</button>
+          </form>
+        </div>
+
+        <!-- edit  -->
+        <div class="overlay-edit" id="overlay-edit">
+          <form id="form-edit">
+            <label for="">Name</label>
+            <input
+              id="change-name"
+              type="text"
+              placeholder="Nhập tên cần sửa"
+            />
+            <p class="error" id="error-edit-name"></p>
+            <label for="">Birthday</label>
+            <input
+              id="change-date"
+              type="text"
+              placeholder="Nhập ngày sinh cần sửa"
+            />
+            <p class="error" id="error-edit-date"></p>
+            <p class="error" id="error-edit-pass"></p>
+            <label for="">Position</label>
+            <select id="change-position">
+              <option value="Admin">Admin</option>
+              <option value="User">User</option>
+            </select>
+
+            <button id="save-change">Save change</button>
+            <button id="exit">Cancel</button>
+          </form>
+        </div>
+      </div>
+    </div>
+    <script src="../js/loadSidebar.js"></script>
+    <script src="../js/admin-manager.js"></script>
+    <script
+      type="module"
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+    ></script>
+    <script
+      nomodule
+      src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+    ></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-j1CDi7MgGQ12Z7Qab0qlWQ/Qqz24Gc6BM0thvEMVjHnfYGF0rmFCozFSxQBxwHKO"
+      crossorigin="anonymous"
+    ></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  </body>
+</html>

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quản lý đào tạo</title>
+    <link
+      rel="icon"
+      type="image/x-icon"
+      href="https://upload.wikimedia.org/wikipedia/commons/b/ba/Logo-Rikkei.png"
+    />
+    <link rel="stylesheet" href="../styles/exam-manager.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="../../styles/font.css">
+    <link rel="stylesheet" href="../../styles/reset.css">
+    <link rel="stylesheet" href="../styles/layout.css">
+</head>
+<body>
+    <div class="layout">
+        <div id="sidebar-container"></div>
+        <div class="container">
+            <!-- Main Content -->
+            <div class="main-content">
+                <div class="header">
+                    <h1>Kỳ thi</h1>
+                    <p>Quản lý kỳ thi</p>
+                    <button class="add-student" onclick="openAddExamModal()"> 
+                        <img height="13px" src="../../assets/icons/plus.png" alt="Thêm kỳ thi">
+                        Thêm đề thi
+                    </button>
+                </div>
+    
+                <div class="filters">
+                    <input type="text" placeholder="Tìm kiếm đề thi..." class="search-bar">
+                    <select>
+                        <option>Trạng thái</option>
+                        <option>Bắt đầu</option>
+                        <option>Đang diễn ra</option>
+                        <option>Đã kết thúc</option>
+                    </select>
+                </div>
+    
+                <!-- Table -->
+                <table class="students-table">
+                    <thead>
+                        <tr>
+                            <th>STT</th>
+                            <th>ID</th>
+                            <th>Kỳ thi</th>
+                            <th>Ngày giờ thi</th>
+                            <th>Ngày giờ kết thúc</th>
+                            <th>Thời gian thi (phút)</th>
+                            <th>Trạng thái</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                    </tbody>
+                </table>
+    
+                <!-- Pagination -->
+                <div class="pagination">
+                    <div class="pagination-buttons" id="paginationButtons">
+                    </div>
+                </div>
+    
+                <!-- Add Exam Modal -->
+                <div id="addExamModal" class="add-exam-modal" style="display: none;">
+                    <div class="modal-content">
+                        <span class="close" onclick="closeAddExamModal()">×</span>
+                        <h2>Thêm kỳ thi mới</h2>
+                        <div class="modal-form">
+                            <div class="form-group">
+                                <label for="examName">Tên kỳ thi</label>
+                                <input type="text" id="examName" placeholder="Nhập tên kỳ thi">
+                                <span id="examNameError" class="error-message"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="examDate">Ngày giờ thi</label>
+                                <input type="datetime-local" id="examDate">
+                                <span id="examDateError" class="error-message"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="examEndDate">Ngày giờ kết thúc</label>
+                                <input type="datetime-local" id="examEndDate">
+                                <span id="examEndDateError" class="error-message"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="examDuration">Thời gian thi (phút)</label>
+                                <input type="number" id="examDuration" placeholder="Nhập thời gian thi (phút)" min="1">
+                                <span id="examDurationError" class="error-message"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="examStatus">Trạng thái</label>
+                                <select id="examStatus">
+                                    <option value="">Chọn trạng thái</option>
+                                    <option value="Bắt đầu">Bắt đầu</option>
+                                    <option value="Đang diễn ra">Đang diễn ra</option>
+                                    <option value="Kết thúc">Kết thúc</option>
+                                </select>
+                                <span id="examStatusError" class="error-message"></span>
+                            </div>
+                            
+                            <div class="form-buttons">
+                                <button class="cancel-btn" onclick="closeAddExamModal()">Hủy</button>
+                                <button class="submit-btn" id="submitExamBtn" onclick="submitExam()">Thêm</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+          </div>    
+      </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="../js/loadSidebar.js"></script>
+    <script src="../js/exam-manager.js"></script>
+</body>
+</html>

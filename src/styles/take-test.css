@@ -1,0 +1,244 @@
+main{
+    padding: 48px 0px 48px 120px;
+    padding-right: 0px;
+}
+
+.main-content{
+    display: flex;
+    flex-direction: row;
+    gap: 48px;
+    width: 100%;
+}
+
+.take-test{
+    flex: 2;
+}
+
+.take-test-container{
+    border-radius: 16px;
+    border-top-left-radius: 0px;
+    padding: 48px 32px;
+    border: 1px solid #EAECF0;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+
+}
+
+.take-test-container .question-container .sentence-number{
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    color: #676767;
+}
+
+.take-test-container .question-container .category{
+    display: flex;
+    flex-direction: row;
+    gap: 8px;
+    margin-bottom: 8px;
+}
+
+.take-test-container .question-container .category p{
+    padding: 2px 8px;
+    border-radius: 16px;
+    color: #AB1F24;
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 18px;
+    vertical-align: middle;
+    background-color: #F8E9EA;
+}
+
+.take-test-container .question-container .question p{
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 30px;
+    font-family: 'SF Pro Display Bold', Arial, sans-serif; 
+}
+
+.take-test-container .question-container .answer{
+    display: flex;
+    flex-direction: column;
+
+}
+
+.take-test-container .question-container .answer div{
+    padding: 16px;
+    border-bottom: 1px solid #DDDDDD;
+}
+
+.take-test-container .question-container .answer .active{
+    background-color: #F0F9FF;
+    border-radius: 8px;
+}
+
+.take-test-container .question-container .answer input{
+    margin-right: 16px;
+}
+
+.take-test-container .question-container .answer label{
+    font-size: 16px;
+    line-height: 24px;
+    color: #101828;
+}
+
+.take-test-container .question-container button{
+    margin-top: 48px;
+    padding: 12px 20px;
+    background-color: #F8E9EA;
+    border: 1px solid #F8E9EA;
+    border-radius: 8px;
+    max-width: 162px;
+    width: 100%;
+    height: fit-content;
+    color: #BC2228;
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 600;
+}
+
+.take-test-container .question-container button:hover{
+    cursor: pointer;
+    background-color: #f8d1d4;
+}
+
+.time-submit{
+    width: 530px;
+    background-color: white;
+    padding: 24px 16px;
+    height: fit-content;
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    flex: 1;
+}
+
+.time-submit .time{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: fit-content;
+    gap: 12px;
+    padding: 4px 12px;
+    background-color: #FFF6F7;
+    border: 1px solid #AB1F24;
+    border-radius: 8px;
+}
+
+.time-submit .time p{
+    font-size: 18px;
+    line-height: 28px;
+    color: #AB1F24;
+}
+
+.time-submit .time svg{
+    color: #AB1F24;
+}
+
+.time-submit .information{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.time-submit .title p:nth-child(1){
+    font-family: 'SF Pro Display Bold', Arial, sans-serif;   
+    font-size: 20px;
+    line-height: 30px;
+}
+
+.time-submit .title{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 16px;
+    line-height: 24px;
+    border-bottom: 1px solid #DDDDDD;
+    padding-bottom: 24px;
+}
+
+.questionList{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.questionList .myQuestion{
+    font-family: 'SF Pro Display Bold', Arial, sans-serif;   
+    font-size: 16px;
+    line-height: 24px;
+}
+
+.questionList .list{
+    display: flex;
+    flex-direction: row;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.questionList .list p{
+    width: 50px;
+    height: 50px;
+    padding: 4px 12px;
+    border: 1px solid #DDDDDD;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 4px;
+}
+
+.questionList .list p:hover{
+    cursor: pointer;
+}
+
+.questionList .list .active{
+    background-color: #4F4574;
+    color: white;
+    border: 1px solid #4F4574;
+}
+
+.submit button{
+    padding: 12px 20px;
+    background-color: #AB1F24;
+    border: 1px solid #AB1F24;
+    border-radius: 8px;
+    width: 100%;
+    font-size: 16px;
+    line-height: 24px;
+    color: white;
+}
+
+.submit button:hover{
+    cursor: pointer;
+    background-color: #c93237;   
+}
+
+.questionList .list .onAnswer{
+    border: 1px solid lightblue;
+    background-color: lightblue;
+}
+
+/* reponsive */
+@media (max-width: 375px) {
+    .take-test-container {
+        padding: 60px 16px 20px;
+        max-width: 343px;
+        width: 100%;
+        border-top-left-radius: 0px;
+        border-top-right-radius: 0px;
+    }
+
+    .take-test {
+        max-width: 343px;
+        width: 100%;
+    }
+
+    .main-content {
+        flex-direction: column;
+    }
+
+    .time-submit {
+        width: 100%;
+    }
+}

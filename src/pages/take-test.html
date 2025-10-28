@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luyện thi FE</title>
+    <link rel="icon" type="image/x-icon" href="https://upload.wikimedia.org/wikipedia/commons/b/ba/Logo-Rikkei.png">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=timer" />
+    <link rel="stylesheet" href="../styles/reset.css">
+    <link rel="stylesheet" href="../styles/font.css">
+    <link rel="stylesheet" href="../styles/take-test.css">
+</head>
+<body>
+    <!-- phần navbar -->
+    <header id="navbar"></header>
+    <!-- phần nội dung chính -->
+    <main>
+        <div class="container">
+            <!-- trang hiện tại, tên đề thi -->
+            <header id="exam-header"></header>
+                <div class="main-content">
+                    <!-- làm bài thi -->
+                    <section class="take-test">
+                        <div class="take-test-container">
+                            <div class="question-container">
+                                <div class="sentence-number">Câu số 1</div>
+                                <div class="category">
+                                    <p>Front-end</p>
+                                    <p>Lập trình</p>
+                                </div>
+                                <div class="question">
+                                    <p>Có thể không sử dụng CSS vẫn layout được hay không?</p>
+                                </div>
+                                <!-- đáp án -->
+                                <div class="answer">
+                                </div>
+                                <button class="next-question-button">Câu tiếp theo &rarr;</button>
+                            </div>
+                        </div>
+                    </section>
+                    <!-- thời gian và nộp bài -->
+                    <aside class="time-submit">
+                        <div class="information">
+                            <div class="time">
+                                <p><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -1050 960 960" width="24px" fill="#AB1F24"><path d="M367.69-850v-60h224.62v60H367.69ZM450-407.69h60v-224.62h-60v224.62ZM480-100q-70.15 0-132-26.77-61.85-26.77-108.15-73.08-46.31-46.3-73.08-108.15Q140-369.85 140-440t26.77-132q26.77-61.85 73.08-108.15 46.3-46.31 108.15-73.08Q409.85-780 480-780q60.08 0 115.73 20.39 55.65 20.38 103.35 58.38l49.84-49.84 42.15 42.15-49.84 49.84q38 47.7 58.38 103.35Q820-500.08 820-440q0 70.15-26.77 132-26.77 61.85-73.08 108.15-46.3 46.31-108.15 73.08Q550.15-100 480-100Zm0-60q116 0 198-82t82-198q0-116-82-198t-198-82q-116 0-198 82t-82 198q0 116 82 198t198 82Zm0-280Z"/></svg></p>
+                                <p><span class="countdown">02:30:00</span></p>
+                            </div>
+                            <div class="title">
+                                <p>Đề thi số 1</p>
+                                <p>Loại đề: đề thi ca sáng</p>
+                                <p>Thời gian thi: 150 phút</p>
+                            </div>
+                            <div class="questionList">
+                                <p class="myQuestion">Danh sách câu hỏi</p>
+                                <div class="list">
+                                    <p class="active" value="1">1</p>
+                                    <p>2</p>
+                                    <p>3</p>
+                                    <p>4</p>
+                                    <p>5</p>
+                                    <p>6</p>
+                                    <p>7</p>
+                                    <p>8</p>
+                                    <p>9</p>
+                                    <p>10</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="submit">
+                            <button id="submit-button">
+                                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -1160 960 960" width="24px" fill="#FFFFFF"><path d="M450-328.46v-336l-98.61 98.61-42.16-43.38L480-780l170.77 170.77-42.16 43.38L510-664.46v336h-60ZM252.31-180Q222-180 201-201q-21-21-21-51.31v-108.46h60v108.46q0 4.62 3.85 8.46 3.84 3.85 8.46 3.85h455.38q4.62 0 8.46-3.85 3.85-3.84 3.85-8.46v-108.46h60v108.46Q780-222 759-201q-21 21-51.31 21H252.31Z"/></svg>
+                                Nộp bài
+                            </button>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </div>
+    </main>
+    <!-- phần footer -->
+    <footer id="footer"></footer>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="../js/loadHeader.js"></script>
+    <script src="../js/take-test.js"></script>
+</body>
+</html>

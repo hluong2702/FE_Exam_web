@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Đổi mật khẩu</title>
+    <link
+      rel="icon"
+      type="image/x-icon"
+      href="https://upload.wikimedia.org/wikipedia/commons/b/ba/Logo-Rikkei.png"
+    />
+    <link rel="stylesheet" href="../styles/change-pass.css" />
+    <link rel="stylesheet" href="../styles/reset.css" />
+  </head>
+  <body>
+    <header id="navbar"></header>
+    <main>
+      <div class="img-login">
+        <img
+          class="image"
+          src="../assets/images/mount-fuji-view-from-kawaguchiko-lake-japan-with-cherry-blossom 1.png"
+          alt=""
+        />
+      </div>
+      <div class="huy">
+        <form id="form-login" action="" class="form-login">
+          <img class="logo" src="../assets/images/logo 1.png" alt="" />
+          <h2>Đổi mật khẩu</h2>
+          <p>
+            Tận hưởng trải nghiệm học tập cá nhân hóa và theo dõi tiến độ của
+            bạn.
+          </p>
+          <div class="email-password">
+            <label for="">Email / Số điện thoại</label>
+            <div class="email-phone">
+              <input id="email" type="text" placeholder="you@company.com" />
+              <img class="icon-sms" src="../assets/icons/sms.png" alt="" />
+            </div>
+
+            <label for="">Mật khẩu hiện tại</label>
+            <div class="password">
+              <input
+                id="password-current"
+                type="password"
+                placeholder="Nhập mật khẩu"
+              />
+              <img class="icon-lock" src="../assets/icons/lock.png" alt="" />
+              <img
+                id="togglePassword-current"
+                class="icon-eye"
+                src="../assets/icons/eye/vuesax/outline/eye-slash.png"
+                alt=""
+              />
+            </div>
+            <label for="">Mật khẩu mới</label>
+            <div class="password">
+              <input
+                id="password-new"
+                type="password"
+                placeholder="Nhập mật khẩu"
+              />
+              <img class="icon-lock" src="../assets/icons/lock.png" alt="" />
+              <img
+                id="togglePassword-new"
+                class="icon-eye"
+                src="../assets/icons/eye/vuesax/outline/eye-slash.png"
+                alt=""
+              />
+            </div>
+            <div class="action">
+              <a class="forget-password" href="./forget-pass.html">Quên mật khẩu?</a>
+            </div>
+            
+            <button type="submit" class="btn-login">Đổi mật khẩu</button>
+            <div class="register">
+              <a href="./login.html">Đăng nhập</a>
+            </div>
+          </div>
+        </form>
+      </div>
+    </main>
+    <img class="image-footer" src="../assets/images/Group.png" alt="" />
+    <script src="../js/change-pass.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  </body>
+</html>

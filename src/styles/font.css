@@ -1,0 +1,17 @@
+@font-face {
+    font-family: 'SF Pro Display';
+    src: url('../assets/fonts/SFPRODISPLAYREGULAR.OTF') format('woff2');
+    font-weight: 600;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'SF Pro Display Bold';
+    src: url('../assets/fonts/SFPRODISPLAYBOLD.OTF') format('woff2');
+    font-weight: 600;
+    font-style: normal;
+}
+
+*{
+    font-family: 'SF Pro Display', Arial, sans-serif;   
+}

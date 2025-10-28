@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luyện thi FE</title>
+    <link rel="icon" type="image/x-icon" href="https://upload.wikimedia.org/wikipedia/commons/b/ba/Logo-Rikkei.png">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=timer" />
+    <link rel="stylesheet" href="../styles/reset.css">
+    <link rel="stylesheet" href="../styles/font.css">
+    <link rel="stylesheet" href="../styles/take-test-result.css">
+</head>
+<body>
+    <!-- phần navbar -->
+    <header id="navbar"></header>
+    <!-- phần nội dung chính -->
+    <main>
+        <div class="container">
+            <!-- trang hiện tại, tên đề thi -->
+            <header id="exam-header"></header>
+                <div class="main-content">
+                    <!-- làm bài thi -->
+                    <section class="take-test">
+                        <div class="take-test-container">
+                            <div class="score-container">
+                                <h1>Kết quả: <span class="score">80/100</span></h1>
+                            </div>
+                            <div class="question-container">
+                            </div>
+                        </div>
+                    </section>
+                    <!-- thời gian và nộp bài -->
+                    <aside class="time-submit">
+                        <div class="information">
+                            <div class="title">
+                                <p>Đề thi số 1</p>
+                                <p>Loại đề: đề thi ca sáng</p>
+                                <p>Thời gian thi: 150 phút</p>
+                            </div>
+                            <div class="questionList">
+                                <p class="myQuestion">Danh sách câu hỏi</p>
+                                <div class="list">
+                                    <p class="correct" value="1">1</p>
+                                    <p class="incorrect">2</p>
+                                    <p>3</p>
+                                    <p>4</p>
+                                    <p>5</p>
+                                    <p>6</p>
+                                    <p>7</p>
+                                    <p>8</p>
+                                    <p>9</p>
+                                    <p>10</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="submit">
+                            <button id="submit-button">
+                                Về trang chủ
+                            </button>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </div>
+    </main>
+    <!-- phần footer -->
+    <footer id="footer"></footer>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="../js/loadComponent.js"></script>
+    <script src="../js/take-test-result.js"></script>
+</body>
+</html>

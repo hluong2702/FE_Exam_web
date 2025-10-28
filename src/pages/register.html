@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Luyện thi FE</title>
+    <link
+      rel="icon"
+      type="image/x-icon"
+      href="https://upload.wikimedia.org/wikipedia/commons/b/ba/Logo-Rikkei.png"
+    />
+    <link rel="stylesheet" href="../styles/register.css" />
+  </head>
+    <body>
+      <header>
+
+      </header>
+      <main>
+        <div>
+          <img
+            class="image-register"
+            src="../assets/images/software-web-development-programming-concept 1.png"
+            alt=""
+          />
+        </div>
+        <div>
+          <form action="form" class="form-register" id="form-register">
+            <img class="logo" src="../assets/images/logo 1.png" alt="" />
+            <div class="title">
+              <h2>Đăng ký</h2>
+              <p>
+                Đăng ký ngay để bắt đầu lộ trình luyện thi FE và nâng cao cơ hội
+                thành công của bạn!
+              </p>
+            </div>
+            <div class="self">
+              <div class="name">
+                <label for="name">Họ và tên</label>
+                <div class="name-user">
+                  <img
+                    class="icon-user"
+                    src="../assets/icons/FE Practice/vuesax/linear/user.png"
+                    alt=""
+                  />
+                  <input
+                    id="name"
+                    class="information"
+                    type="text"
+                    placeholder="Họ và tên"
+                  />
+                  <p class="error" id="error-name"></p>
+                </div>
+              </div>
+              <div class="date">
+                <label for="date">Ngày sinh</label>
+                <div class="birthday">
+                  <img
+                    class="icon-calendar"
+                    src="../assets/icons/calendar-2.png"
+                    alt=""
+                  />
+                  <input
+                    id="time"
+                    class="information"
+                    type="date"
+                    placeholder="21/04/2025"
+                  />
+                  <p class="error" id="error-date"></p>
+                </div>
+              </div>
+            </div>
+            <!--  -->
+
+            <label class="email-phone" for="email">Email / Số điện thoại</label>
+            <div class="email-user">
+              <img class="icon-email" src="../assets/icons/sms.png" alt="" />
+              <input
+                id="email"
+                class="input"
+                type="text"
+                placeholder="you@company.com"
+              />
+              <p class="error" id="error-email"></p>
+            </div>
+            <!--  -->
+            <label class="label-password" for="password">Mật khẩu</label>
+            <div class="password-user">
+              <img class="icon-lock" src="../assets/icons/lock.png" alt="" />
+              <img
+                id="togglePassword"
+                class="eye-slash"
+                src="../assets/icons/eye/vuesax/outline/eye-slash.png"
+                alt=""
+              />
+              <input
+                id="password"
+                class="input"
+                type="password"
+                placeholder="Nhập mật khẩu"
+              />
+              <p class="error" id="error-password"></p>
+            </div>
+
+            <!--  -->
+
+            <label class="label-confirmPassword" for="confirm"
+              >Xác nhận mật khẩu</label
+            >
+            <div class="confirm">
+              <img class="icon-lock" src="../assets/icons/lock.png" alt="" />
+              <img
+                id="toggleConfirm"
+                class="eye-slash"
+                src="../assets/icons/eye/vuesax/outline/eye-slash.png"
+                alt=""
+              />
+              <input
+                id="confirm-password"
+                class="input"
+                type="password"
+                placeholder="Xác nhận mật khẩu"
+              />
+              <p class="error" id="error-confirm"></p>
+            </div>
+
+            <!--  -->
+            <div class="policy">
+              <input type="checkbox" value="" id="check" />
+              <label for="policy"
+                >Tôi đồng ý với điều khoản sử dụng và chính sách dịch vụ</label
+              >
+              <p
+                class="error-policy"
+                style="color: red; display: none"
+                id="error-check"
+              ></p>
+            </div>
+            <button class="btn-register">Đăng ký</button>
+            <div class="login">
+              Đã có tài khoản? <a href="./login.html">Đăng nhập</a>
+            </div>
+          </form>
+        </div>
+      </main>
+      <img class="image-footer" src="../assets/images/Group.png" alt="" />
+      <footer></footer>
+      <script src="../js/register.js"></script>
+    </body>
+</html>

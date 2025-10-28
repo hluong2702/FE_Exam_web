@@ -1,0 +1,45 @@
+.container-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  padding: 24px;
+  min-width: 285px;
+  max-width: 286px;
+  height: 100vh;
+  border: 1px solid #e5e7eb;
+  font-size: 18px;
+  font-weight: 400px;
+  line-height: 100%;
+  background-color: white;
+}
+
+.logo img {
+  width: 100%;
+}
+
+.feature {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.feature div {
+  padding: 12px;
+}
+
+.feature a {
+  text-decoration: none;
+  color: black;
+}
+
+.log-out {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  transition: transform 0.2s ease;
+}
+
+.log-out:hover {
+  cursor: pointer;
+  transform: scale(1.03);
+}

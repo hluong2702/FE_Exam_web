@@ -1,0 +1,75 @@
+main{
+    padding: 48px 120px 48px 120px;
+    background-color: #FAFAFA;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+}
+
+.header{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 32px;
+}
+
+.header .title h1{
+    font-family: 'SF Pro Display Bold', Arial, sans-serif;   
+    font-weight: 700;
+    font-size: 40px;
+    line-height: 48px;
+}
+
+.siteAddress{
+    font-size: 18px;
+    line-height: 28px;
+}
+
+.siteAddress .first-page{
+    font-weight: 400;
+    font-family: 'SF Pro Display Bold', Arial, sans-serif; 
+    color: #B5B5B5;
+}
+
+.siteAddress .pages{
+    font-weight: 600;
+}
+
+
+
+.take-test{
+    width: 952px;
+}
+
+.exam-list{
+    display: flex;
+    flex-direction: row;
+    gap: 16px;
+}
+
+.exam-list div{
+    padding: 12px 28px;
+    background-color: #F2F4F7;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 28px;
+}
+
+.exam-list div:hover{
+    cursor: pointer;
+}
+
+.exam-list .active{
+    background-color: #BC2228;
+    color: white;
+}
+
+.first-page:hover,
+.pages:hover,
+.exam-list div:hover{
+    cursor: pointer;
+}

@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Trang chủ</title>
+    <link
+      rel="icon"
+      type="image/x-icon"
+      href="https://upload.wikimedia.org/wikipedia/commons/b/ba/Logo-Rikkei.png"
+    />
+    <link rel="stylesheet" href="../styles/font.css" />
+    <link rel="stylesheet" href="../styles/home.css" />
+  </head>
+  <body>
+    <header id="navbar"></header>
+    <main>
+      <!-- code ghi ở đây -->
+      <!-- banner -->
+      <div class="banner">
+        <div class="banner-computer">
+          <img
+            class="img-banner"
+            src="../assets/images/Hero Banner.png"
+            alt=""
+          />
+          <div class="text-banner">
+            <h1>Tự Tin Bước Vào Kỳ Thi FE Với Lộ Trình Luyện Thi Thông Minh</h1>
+            <p>Luyện thi hiệu quả, nắm chắc thành công ngay từ hôm nay</p>
+          </div>
+        </div>
+        <!-- Ảnh thay thế khi responsive -->
+        <img
+          class="banner-mobile"
+          src="../assets/images/banner-mobile.png"
+          alt="Banner-mobile"
+        />
+      </div>
+      <div class="container">
+        <!--container bên trái -->
+        <div class="container-left">
+          <!-- bài viết mới nhất  -->
+          <span class="textContentNew">Bài viết mới</span>
+          <div class="contentNew" data-url="https://rikkei.edu.vn/">
+            <div class="contentMain">
+              <h3>Authentication & Authorization trong ReactJS</h3>
+              <p>
+                Chào bạn! Nếu bạn đã là học viên khóa Pro của Rikkei Academy,
+                chắc hẳn bạn đã biết tới Dev Mode - giúp thực hành code song
+                song khi xem..
+              </p>
+              <div class="contentMain-icon">
+                <div class="fix">
+                  <img src="../assets/icons/clock.png" alt="" /> 8 tháng trước
+                </div>
+                <div class="line"></div>
+                <div class="fix">
+                  <img src="../assets/icons/book.png" alt="" /> 10-15 phút đọc
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="contentNew"
+            data-url="https://rikkei.edu.vn/khoa-hoc-lap-trinh-cho-nguoi-moi-bat-dau/"
+          >
+            <div class="contentMain">
+              <h3>Authentication & Authorization trong ReactJS</h3>
+              <p>
+                Chào bạn! Nếu bạn đã là học viên khóa Pro của Rikkei Academy,
+                chắc hẳn bạn đã biết tới Dev Mode - giúp thực hành code song
+                song khi xem..
+              </p>
+              <div class="contentMain-icon">
+                <div class="fix">
+                  <img src="../assets/icons/clock.png" alt="" /> 8 tháng trước
+                </div>
+                <div class="line"></div>
+                <div class="fix">
+                  <img src="../assets/icons/book.png" alt="" /> 10-15 phút đọc
+                </div>
+              </div>
+            </div>
+          </div>
+          <div
+            class="contentNew"
+            data-url="https://rikkei.edu.vn/dao-tao-lap-trinh-vien-tieng-nhat/"
+          >
+            <div class="contentMain">
+              <h3>Authentication & Authorization trong ReactJS</h3>
+              <p>
+                Chào bạn! Nếu bạn đã là học viên khóa Pro của Rikkei Academy,
+                chắc hẳn bạn đã biết tới Dev Mode - giúp thực hành code song
+                song khi xem..
+              </p>
+              <div class="contentMain-icon">
+                <div class="fix">
+                  <img src="../assets/icons/clock.png" alt="" /> 8 tháng trước
+                </div>
+                <div class="line"></div>
+                <div class="fix">
+                  <img src="../assets/icons/book.png" alt="" /> 10-15 phút đọc
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- dòng kẻ line -->
+          <div class="mainLine"></div>
+          <!-- Thanh tìm kiếm -->
+          <div class="search-container-left">
+            <div class="searchInput">
+              <input type="text" placeholder="Lựa chọn hoặc tìm kiếm đề thi " />
+            </div>
+
+            <button>
+              <img
+                class="icon-search"
+                src="../assets/icons/search-normal.png"
+                alt=""
+              /><span>Tìm kiếm</span>
+            </button>
+          </div>
+          <!-- tiêu đề  -->
+          <div class="examSet">
+            <span>Đề thi mới nhất</span>
+          </div>
+          <!-- các bộ đề -->
+          <div class="examList" id="examList">
+            <div class="exam">
+              <!-- <h3>Đề thi số 1</h3>
+              <div class="top">
+                <div class="fix">
+                  <img src="../assets/icons/clock.png" alt="" />120 phút
+                </div>
+                <div class="line"></div>
+                <div class="fix">
+                  <img src="../assets/icons/book.png" alt="" />1 bài thi
+                </div>
+              </div>
+              <div class="bottom">
+                <div class="fix">
+                  <img src="../assets/icons/messages.png" alt="" />100 câu hỏi
+                </div>
+                <div class="line"></div>
+                <div class="fix">
+                  <img src="../assets/icons/profile-2user.png" alt="" />1024 học
+                  viên
+                </div>
+              </div>
+              <button id="btnTestExam">Làm bài</button>
+            </div>
+            <div class="exam">
+              <h3>Đề thi số 2</h3>
+              <div class="top">
+                <div class="fix">
+                  <img src="../assets/icons/clock.png" alt="" />120 phút
+                </div>
+                <div class="line"></div>
+                <div class="fix">
+                  <img src="../assets/icons/book.png" alt="" />1 bài thi
+                </div>
+              </div>
+              <div class="bottom">
+                <div class="fix">
+                  <img src="../assets/icons/messages.png" alt="" />100 câu hỏi
+                </div>
+                <div class="line"></div>
+                <div class="fix">
+                  <img src="../assets/icons/profile-2user.png" alt="" />1024 học
+                  viên
+                </div>
+              </div>
+              <button>Làm bài</button>
+            </div>
+            <div class="exam">
+              <h3>Đề thi số 3</h3>
+              <div class="top">
+                <div class="fix">
+                  <img src="../assets/icons/clock.png" alt="" />120 phút
+                </div>
+                <div class="line"></div>
+                <div class="fix">
+                  <img src="../assets/icons/book.png" alt="" />1 bài thi
+                </div>
+              </div>
+              <div class="bottom">
+                <div class="fix">
+                  <img src="../assets/icons/messages.png" alt="" />100 câu hỏi
+                </div>
+                <div class="line"></div>
+                <div class="fix">
+                  <img src="../assets/icons/profile-2user.png" alt="" />1024 học
+                  viên
+                </div>
+              </div>
+              <button>Làm bài</button>
+            </div>
+            <div class="exam">
+              <h3>Đề thi số 4</h3>
+              <div class="top">
+                <div class="fix">
+                  <img src="../assets/icons/clock.png" alt="" />120 phút
+                </div>
+                <div class="line"></div>
+                <div class="fix">
+                  <img src="../assets/icons/book.png" alt="" />1 bài thi
+                </div>
+              </div>
+              <div class="bottom">
+                <div class="fix">
+                  <img src="../assets/icons/messages.png" alt="" />100 câu hỏi
+                </div>
+                <div class="line"></div>
+                <div class="fix">
+                  <img src="../assets/icons/profile-2user.png" alt="" />1024 học
+                  viên
+                </div>
+              </div>
+              <button>Làm bài</button>
+            </div>
+            <div class="exam">
+              <h3>Đề thi số 5</h3>
+              <div class="top">
+                <div class="fix">
+                  <img src="../assets/icons/clock.png" alt="" />120 phút
+                </div>
+                <div class="line"></div>
+                <div class="fix">
+                  <img src="../assets/icons/book.png" alt="" />1 bài thi
+                </div>
+              </div>
+              <div class="bottom">
+                <div class="fix">
+                  <img src="../assets/icons/messages.png" alt="" />100 câu hỏi
+                </div>
+                <div class="line"></div>
+                <div class="fix">
+                  <img src="../assets/icons/profile-2user.png" alt="" />1024 học
+                  viên
+                </div>
+              </div>
+              <button>Làm bài</button>
+            </div>
+            <div class="exam">
+              <h3>Đề thi số 6</h3>
+              <div class="top">
+                <div class="fix">
+                  <img src="../assets/icons/clock.png" alt="" />120 phút
+                </div>
+                <div class="line"></div>
+                <div class="fix">
+                  <img src="../assets/icons/book.png" alt="" />1 bài thi
+                </div>
+              </div>
+              <div class="bottom">
+                <div class="fix">
+                  <img src="../assets/icons/messages.png" alt="" />100 câu hỏi
+                </div>
+                <div class="line"></div>
+                <div class="fix">
+                  <img src="../assets/icons/profile-2user.png" alt="" />1024 học
+                  viên
+                </div>
+              </div>
+              <button>Làm bài</button> -->
+            </div>
+          </div>
+          <!-- ảnh reponsive trên mobile -->
+          <div class="img-mobile">
+            <img
+              class="img-mobile-1"
+              src="../assets/images/picture-1-mobile.png"
+              alt="img-mobile"
+            />
+            <img
+              class="img-mobile-2"
+              src="../assets/images/picture-2-mobile.png"
+              alt="img-mobile"
+            />
+            <img
+              class="img-mobile-3"
+              src="../assets/images/picture-3-mobile.png"
+              alt="img-mobile"
+            />
+          </div>
+          <!-- Mẹo làm bài thi -->
+          <div class="tips">
+            <span
+              ><img src="../assets/icons/flash-circle.png" alt="" />Mẹo làm bài
+              thi</span
+            >
+            <h4>Lorem ipsum dolor sit amet consectetur:</h4>
+            <br />
+            <p>
+              Ornare eu elementum felis porttitor nunc tortor. Ornare neque
+              accumsan metus nulla ultricies maecenas rhoncus ultrices cras.
+              Vestibulum varius adipiscing ipsum pharetra. Semper ullamcorper
+              malesuada ut auctor scelerisque. Sit morbi pellentesque adipiscing
+              pellentesque habitant ullamcorper est. In dolor sit platea
+              faucibus ut dignissim pulvinar.
+            </p>
+            <br />
+            <h4>
+              Semper lacinia non lectus mauris sed eget scelerisque facilisis
+              donec:
+            </h4>
+            <br />
+            <ul>
+              <li>
+                Tellus molestie leo gravida feugiat. Ipsum est lacus lobortis
+                accumsan eget.
+              </li>
+              <li>
+                Tellus molestie leo gravida feugiat. Ipsum est lacus lobortis
+                accumsan eget.
+              </li>
+              <li>
+                Tellus molestie leo gravida feugiat. Ipsum est lacus lobortis
+                accumsan eget.
+              </li>
+            </ul>
+          </div>
+
+          <!--Quy định làm bài  -->
+
+          <div class="regulations">
+            <span
+              ><img src="../assets/icons/book (1).png" alt="" />Quy định làm bài
+              thi</span
+            >
+            <h4>Lorem ipsum dolor sit amet consectetur:</h4>
+            <br />
+            <p>
+              Ornare eu elementum felis porttitor nunc tortor. Ornare neque
+              accumsan metus nulla ultricies maecenas rhoncus ultrices cras.
+              Vestibulum varius adipiscing ipsum pharetra. Semper ullamcorper
+              malesuada ut auctor scelerisque. Sit morbi pellentesque adipiscing
+              pellentesque habitant ullamcorper est. In dolor sit platea
+              faucibus ut dignissim pulvinar.
+            </p>
+            <br />
+            <h4>
+              Semper lacinia non lectus mauris sed eget scelerisque facilisis
+              donec:
+            </h4>
+            <br />
+            <ul>
+              <li>
+                Tellus molestie leo gravida feugiat. Ipsum est lacus lobortis
+                accumsan eget.
+              </li>
+              <li>
+                Tellus molestie leo gravida feugiat. Ipsum est lacus lobortis
+                accumsan eget.
+              </li>
+              <li>
+                Tellus molestie leo gravida feugiat. Ipsum est lacus lobortis
+                accumsan eget.
+              </li>
+            </ul>
+          </div>
+        </div>
+        <!--container bên phải -->
+        <div class="container-right">
+          <img
+            class="pictureTop"
+            src="../assets/images/Banner-2.png"
+            alt=""
+            data-url="https://rikkei.edu.vn/kien-thuc-chuyen-mon/"
+          />
+          <img
+            class="pictureMid"
+            src="../assets/images/Banner.png"
+            alt=""
+            data-url="https://rikkei.edu.vn/kham-pha-nhat-ban/"
+          />
+          <img
+            class="pictureBot"
+            src="../assets/images/Banner-1.png"
+            alt=""
+            data-url="https://rikkei.edu.vn/thong-tin-su-kien/"
+          />
+        </div>
+      </div>
+    </main>
+    <footer id="footer"></footer>
+    <script src="../js/home.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="../js/loadComponent.js"></script>
+  </body>
+</html>

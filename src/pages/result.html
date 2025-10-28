@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luyện thi FE</title>
+    <link rel="icon" type="image/x-icon" href="https://upload.wikimedia.org/wikipedia/commons/b/ba/Logo-Rikkei.png">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=timer" />
+    <link rel="stylesheet" href="../styles/reset.css">
+    <link rel="stylesheet" href="../styles/font.css">
+    <link rel="stylesheet" href="../styles/result.css">
+
+</head>
+<body>
+    <header id="navbar"></header>
+    <main>
+        <div class="container">
+            <header id="exam-header"></header>
+            <div class="main-content">
+                <!-- Phần nội dung chính -->
+                <img src="../assets/images/Cat-3.png" alt="cat-3">
+                <div class="content">
+                    <div class="no-result">
+                        <h1>Bạn chưa hoàn thành bài thi nào!</h1>
+                        <p>Hãy bắt đầu ngay để tiến gần hơn đến mục tiêu FE của mình</p>
+                        <button class="startButton">Bắt đầu &nbsp; <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 -960 960 960" width="20px" fill="#FFFFFF"><path d="M648.08-454H212v-52h436.08L443.23-710.85 480-748l268 268-268 268-36.77-37.15L648.08-454Z"/></svg></button>
+                    </div> 
+                    <div class="result">
+                        <h1>Kết quả: <span id="score">80/100</span></h1>
+                        <p>Hãy nghỉ ngơi 1 chút và sẵn sàng chinh phục ca thi tiếp theo!</p>
+                        <button class="startButton">Xem lại bài thi &nbsp; <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 -960 960 960" width="20px" fill="#FFFFFF"><path d="M648.08-454H212v-52h436.08L443.23-710.85 480-748l268 268-268 268-36.77-37.15L648.08-454Z"/></svg></button>
+                    </div>
+                </div>
+            </div>
+    </main>
+    <footer id="footer"></footer>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="../js/loadHeader.js"></script>
+    <script src="../js/result.js"></script>
+</body>
+</html>

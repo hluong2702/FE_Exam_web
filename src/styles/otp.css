@@ -1,0 +1,147 @@
+main {
+    display: flex;
+    gap: 135px;
+    align-items: center;
+}
+
+.image-otp {
+    width: 520px;
+    margin-left: 32px;
+    margin-top: 10px;
+    border-radius: 8px;
+    margin-right: 8px;
+}
+
+.logo {
+    width: 231px;
+    margin-bottom: 40px;
+}
+
+.otp-code {
+    width: 35px;
+    height: 35px;
+    text-align: center;
+    border-radius: 8px;
+    border: 1px solid #98A2B3;
+    margin-top: 20px;
+    margin-right: 5px;
+}
+.confirm-register {
+    width: 600px;
+    height: 36px;
+    color: white;
+    background-color: #BC2228;
+    border-radius: 8px;
+    border: 1px solid transparent;
+    margin-top: 32px;
+    margin-bottom: 16px;
+    cursor: pointer;
+}
+
+a {
+    text-decoration: none;
+    color: #BC2228;
+}
+p{
+    margin-top: 10px;
+}
+
+
+.login {
+    text-align: center;
+}
+
+.image-footer {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    pointer-events: none;
+}
+
+
+@media (max-width: 376px) {
+
+    main {
+        width: 343px;
+        height: fit-content;
+        margin-left: -110px;
+        
+    }
+
+    .image-otp{
+        display: none;
+    }
+    
+    .image-footer{
+        display: none;
+    }
+
+    .logo{
+        width: 181px;
+        height: 40px;
+        scale: crop;
+        margin-left: 81px;
+        margin-bottom: 24px;
+    
+    }
+
+    h2{
+        width: 148px;
+        height: 32px;
+        font-family: SF Pro Display;
+        font-weight: 600;
+        font-size: 24px;
+        line-height: 32px;
+        letter-spacing: 0%;
+        text-align: center;
+        margin-left: 97px;
+        margin-bottom: 10px;
+
+
+    }
+    p{
+        width: 343px;
+        height: 48px;
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 24px;
+        letter-spacing: 0%;
+        text-align: center;
+
+
+    }
+    .btn-otp{
+        width: fit-content;
+        height: 48px;
+        display: flex;
+        gap: 8px;
+        justify-content: center;
+        align-items: center;
+        margin-top: 32px;
+        margin-bottom: 8px;
+        margin-left: 20px;
+    }
+
+    .otp-code{
+        width: 40px;
+        height:40px;
+        border-radius: 8px;
+        padding: 4px;
+       
+    }
+    
+    .confirm-register{
+        width: 343px;
+        height: 48px;
+        border-radius: 8px;
+        text-align: center;
+       
+    }
+
+    .login{
+        width: fit-content;
+        height: 20px;
+        margin-left: 82.5px;
+    }
+
+}

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luyện thi FE</title>
+    <link rel="icon" type="image/x-icon" href="https://upload.wikimedia.org/wikipedia/commons/b/ba/Logo-Rikkei.png">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=timer" />
+    <link rel="stylesheet" href="../styles/reset.css">
+    <link rel="stylesheet" href="../styles/font.css">
+    <link rel="stylesheet" href="../styles/exam-header.css">
+    <link rel="stylesheet" href="../styles/score-progess.css">
+
+</head>
+<body>
+    <header id="navbar"></header>
+    <main>
+        <div class="container">
+            <header id="exam-header"></header>
+            <div class="main-content">
+                <!-- Phần nội dung chính -->
+                 <div class="progess-circle-container">
+                    <div class="progress-container morning">
+                        <p class="title">Đề Thi Ca Sáng</p>
+                        <svg class="progress-circle">
+                            <circle class="progress-circle-bg" cx="100" cy="100" r="90"></circle>
+                            <circle class="progress-circle-bar circle-1" cx="100" cy="100" r="90"></circle>
+                        </svg>
+                        <div class="percentage" class="percentageText">
+                            <p>Tổng điểm</p>
+                            <p class="totalScore">80/100</p>
+                        </div>
+                    </div>
+                    <div class="progress-container affternoon">
+                        <p class="title">Đề Thi Ca Chiều</p>
+                        <svg class="progress-circle">
+                            <circle class="progress-circle-bg" cx="100" cy="100" r="90"></circle>
+                            <circle class="progress-circle-bar circle-2" cx="100" cy="100" r="90"></circle>
+                        </svg>
+                        <div class="percentage" class="percentageText">
+                            <p>Tổng điểm</p>
+                            <p class="totalScore">0/100</p>
+                        </div>
+                    </div>
+                 </div>
+                 <div class="status">
+                    <h1>Bạn đã hoàn thành đề thi</h1>
+                    <p>Hãy chuẩn bị để tiếp tục chinh phục</p>
+                 </div>
+                 <div class="button">
+                    <!-- <button id="restart">Làm lại &nbsp; <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 -1050 960 960" width="20px" fill="#000000"><path d="M440-80q-50-5-96-24.5T256-156l56-58q29 21 61.5 34t66.5 18v82Zm80 0v-82q104-15 172-93.5T760-438q0-117-81.5-198.5T480-718h-8l64 64-56 56-160-160 160-160 56 58-62 62h6q75 0 140.5 28.5t114 77q48.5 48.5 77 114T840-438q0 137-91 238.5T520-80ZM198-214q-32-42-51.5-88T122-398h82q5 34 18 66.5t34 61.5l-58 56Zm-76-264q6-51 25-98t51-86l58 56q-21 29-34 61.5T204-478h-82Z"/></svg></button> -->
+                    <button id="complete">Về trang chủ &nbsp; <svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 -1150 960 960" width="20px" fill="#FFFFFF"><path d="M648.08-454H212v-52h436.08L443.23-710.85 480-748l268 268-268 268-36.77-37.15L648.08-454Z"/></svg></button>                     
+                 </div>
+            </div>
+    </main>
+    <footer id="footer"></footer>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="../js/loadHeader.js"></script>
+    <script src="../js/score-progess.js"></script>
+</body>
+</html>
